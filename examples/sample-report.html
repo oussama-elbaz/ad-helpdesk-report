@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Active Directory health report</title>
+<style>
+body { font-family: "Segoe UI", Arial, sans-serif; margin: 2em; color: #222; }
+h1 { margin-bottom: 0; }
+.subtitle { color: #666; margin-top: .2em; }
+h2 { margin-top: 1.6em; border-bottom: 2px solid #ddd; padding-bottom: .2em; }
+table { border-collapse: collapse; width: 100%; font-size: .92em; }
+th, td { border: 1px solid #ccc; padding: 6px 9px; text-align: left; }
+th { background: #f2f2f2; }
+tr:nth-child(even) { background: #fafafa; }
+.empty { color: #2a7d2a; font-style: italic; }
+.summary li { margin: .15em 0; }
+</style>
+</head><body>
+<h1>Active Directory health report</h1>
+<p class="subtitle">SAMPLE generated from mock data - not a real domain</p>
+<h2>Summary</h2><ul class="summary">
+<li>Passwords expiring soon: <strong>2</strong></li>
+<li>Locked-out users: <strong>1</strong></li>
+<li>Disabled users: <strong>1</strong></li>
+<li>Stale computers (90+ days): <strong>2</strong></li>
+<li>Privileged group members: <strong>2</strong></li>
+</ul>
+<h2>Passwords expiring soon</h2>
+<table>
+<thead><tr><th>SamAccountName</th><th>Name</th><th>ExpiresOn</th><th>DaysLeft</th></tr></thead>
+<tbody>
+<tr><td>a.bennani</td><td>Amina Bennani</td><td>2026-11-30 17:38</td><td>2</td></tr>
+<tr><td>y.tazi</td><td>Yassine Tazi</td><td>2026-12-07 17:38</td><td>9</td></tr>
+</tbody></table>
+
+<h2>Locked-out users</h2>
+<table>
+<thead><tr><th>SamAccountName</th><th>Name</th><th>Enabled</th></tr></thead>
+<tbody>
+<tr><td>s.idrissi</td><td>Sara Idrissi</td><td>True</td></tr>
+</tbody></table>
+
+<h2>Disabled users</h2>
+<table>
+<thead><tr><th>SamAccountName</th><th>Name</th><th>LastLogonDate</th></tr></thead>
+<tbody>
+<tr><td>old.intern</td><td>Old Intern</td><td>2026-02-01 17:38</td></tr>
+</tbody></table>
+
+<h2>Stale computers (90+ days)</h2>
+<table>
+<thead><tr><th>Name</th><th>OperatingSystem</th><th>LastLogonDate</th><th>StaleSinceDays</th></tr></thead>
+<tbody>
+<tr><td>PC-ACC-014</td><td>Windows 10 Pro</td><td>2026-07-08 17:38</td><td>143</td></tr>
+<tr><td>PC-STK-002</td><td>Windows 11 Pro</td><td></td><td>never logged on</td></tr>
+</tbody></table>
+
+<h2>Privileged group members</h2>
+<table>
+<thead><tr><th>Group</th><th>SamAccountName</th><th>Name</th><th>ObjectClass</th></tr></thead>
+<tbody>
+<tr><td>Domain Admins</td><td>admin.oelbaz</td><td>Oussama El Baz (admin)</td><td>user</td></tr>
+<tr><td>Domain Admins</td><td>svc_backup</td><td>Backup service</td><td>user</td></tr>
+</tbody></table>
+
+</body></html>
