@@ -1,0 +1,10 @@
+# Windows build outputs
+*.exe
+*.msi
+
+# Report output folders produced by the script
+ad-report-*/
+
+# Editor files
+.vscode/
+*.bak
